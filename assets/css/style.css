@@ -311,3 +311,4 @@ html:not(.locked) .gate { display: none; }
 .quote blockquote p { margin: 0; }
 .quote blockquote p + p { margin-top: 0.6em; }
 .quote--long blockquote { font-size: clamp(1.25rem, 2.1vw, 2rem); line-height: 1.2; letter-spacing: -0.025em; max-width: 52rem; }
+.link-row { display: flex; flex-wrap: wrap; gap: 16px; }
