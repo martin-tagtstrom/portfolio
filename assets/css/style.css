@@ -281,7 +281,7 @@ html:not(.locked) .gate { display: none; }
   padding: 5.5rem var(--gutter) 1rem;
   background: var(--black); color: var(--white);
 }
-.gate-form { align-self: center; justify-self: center; width: min(100%, 26rem); text-align: center; }
+.gate-form { align-self: center; justify-self: start; width: min(100%, 26rem); text-align: left; }
 .gate-form label { display: block; font-size: var(--small); color: #b3b3b3; margin-bottom: 1rem; }
 .gate-row { display: flex; border-bottom: 1px solid var(--white); }
 .gate-row input {

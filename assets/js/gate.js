@@ -30,7 +30,7 @@
     const gate = document.createElement("div");
     gate.className = "gate";
     gate.innerHTML = `
-      <h1 class="display hero-title"><span>Martin Tägtström</span><span>Product Experience Design.</span></h1>
+      <h1 class="display hero-title"><span>Martin Tägtström</span></h1>
       <form class="gate-form" novalidate>
         <label for="gate-input">This portfolio is password protected.</label>
         <div class="gate-row">
