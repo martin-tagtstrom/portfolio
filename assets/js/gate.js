@@ -42,7 +42,7 @@
       <div class="meta-row">
         <span>Need access? Get in touch.</span>
         <a href="mailto:mtagtstrom@gmail.com">mtagtstrom@gmail.com</a>
-        <a href="tel:+46701433074">+46 70 143 30 74</a>
+        <a href="https://www.linkedin.com/in/martin-tagtstrom">LinkedIn</a>
       </div>`;
     document.body.prepend(gate);
     const form = gate.querySelector("form");
