@@ -116,7 +116,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
   .hero-title { grid-template-columns: 1fr 1fr; gap: var(--gutter); }
 }
 .meta-row {
-  display: grid; grid-template-columns: 1fr auto auto; gap: 1.5rem;
+  display: flex; justify-content: flex-end; gap: 1.5rem;
   font-size: var(--small);
 }
 
@@ -200,12 +200,12 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 
 /* Footer */
 .site-footer {
-  display: grid; grid-template-columns: 1fr auto auto; gap: 1.5rem;
+  display: flex; justify-content: flex-end; gap: 1.5rem;
   padding: 1rem var(--gutter); font-size: var(--small); color: #b3b3b3;
 }
 .site-footer a:hover { color: var(--white); }
 @media (max-width: 640px) {
-  .site-footer, .meta-row { grid-template-columns: 1fr; gap: 0.25rem; }
+  .site-footer, .meta-row { flex-direction: column; gap: 0.25rem; }
 }
 
 /* Lightbox */
